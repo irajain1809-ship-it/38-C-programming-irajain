@@ -2,16 +2,16 @@
 
 int main()
 {
-    float l, b, area, perimeter;
+    char ch;
 
-    printf("Enter length and breadth: ");
-    scanf("%f %f", &l, &b);
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
 
-    area = l * b;
-    perimeter = 2 * (l + b);
-
-    printf("Area = %.2f\n", area);
-    printf("Perimeter = %.2f", perimeter);
+    if ((ch >= 'A' && ch <= 'Z') ||
+        (ch >= 'a' && ch <= 'z'))
+        printf("It is an alphabet");
+    else
+        printf("It is not an alphabet");
 
     return 0;
 }
